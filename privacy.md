@@ -10,7 +10,7 @@ LINE秘書ボット（以下「本ボット」）が扱う情報と、その使�
 
 メッセージは、予定やタスクの読み取りと返信の作成のために、AnthropicのClaude APIに送ります。GoogleカレンダーとTickTickの情報は、運営者本人の予定とタスクの確認・登録にだけ使います。表示名とユーザーIDは、返信やリマインドで相手の名前を出したり、メンションしたりするために使います。
 
-宿・お店・観光地の候補を出すために、Google Maps Platform（Places API）を使います。探す言葉（位置情報が送られたときは、その緯度経度を含みます）をGoogleに送り、返ってきた場所の情報をカードにして返信します。Googleマップの機能と情報の利用には、その時点の[Googleマップ追加利用規約](https://maps.google.com/help/terms_maps/)と[Googleプライバシーポリシー](https://policies.google.com/privacy)が適用されます（[利用規約](terms.html)）。
+宿・お店・観光地の候補を出すために、Google Maps Platform（Places API）を使います。探す言葉（位置情報が送られたときは、その緯度経度を含みます）をGoogleに送り、返ってきた場所の情報をカードにして返信します。返事の文を書くために、場所の情報（名前・評価・営業時間など）はAnthropicのClaude APIにも送ります。Googleマップの機能と情報の利用には、その時点の[Googleマップ追加利用規約](https://maps.google.com/help/terms_maps/)と[Googleプライバシーポリシー](https://policies.google.com/privacy)が適用されます（[利用規約](terms.html)）。
 
 ## 位置情報
 
