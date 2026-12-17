@@ -4,4 +4,4 @@ Studio H.O. の代表者が個人で使うLINE秘書ボットです。LINEの会
 
 一般向けのサービスではありません。Googleアカウントで連携するのは運営者本人だけです。
 
-[プライバシーポリシー](privacy.html)
+[プライバシーポリシー](privacy.html)　[利用規約](terms.html)
